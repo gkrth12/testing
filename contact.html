@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | GT Notes Nepal</title>
+<link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+<header>
+  <div class="nav-row">
+    <a class="brand" href="#">
+      <span class="logo-badge">🎓</span>
+      <span>
+        <div class="brand-name">GT Notes Nepal</div>
+        <div class="brand-tag">Free SEE & NEB Notes, Past Questions & Study Resources</div>
+      </span>
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="+2.html">+2 / Course</a></li>
+        <li><a href="Seesubjects.html">Secondary Level</a></li>
+        <li><a href="free.html">Free Resources</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+    <div class="header-right">
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="+2.html">+2 / Course</a></li>
+      <li><a href="Seesubjects.html">Secondary Level</a></li>
+      <li><a href="free.html">Free Resources</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <div class="eyebrow">Get in Touch</div>
+      <h1>Contact Us</h1>
+      <p class="lead">Have a question, suggestion, feedback or found an issue? We'd love to hear from you.</p>
+    </div>
+    <div class="hero-art">
+      <svg viewBox="0 0 420 340" xmlns="http://www.w3.org/2000/svg">
+        <rect x="60" y="230" width="230" height="20" rx="6" fill="#f5941f"/>
+        <rect x="70" y="205" width="210" height="20" rx="6" fill="#2f7bf6"/>
+        <rect x="90" y="140" width="170" height="60" rx="10" fill="#fff" stroke="#e7e9f5" stroke-width="2"/>
+        <path d="M95 148 L175 185 L255 148" stroke="#7b5cf0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="185" cy="95" r="30" fill="#eef1fb" stroke="#4c3fd9" stroke-width="3"/>
+        <circle cx="185" cy="85" r="12" fill="#4c3fd9"/>
+        <rect x="163" y="97" width="44" height="34" rx="14" fill="#4c3fd9"/>
+        <circle cx="305" cy="150" r="26" fill="#17ad6b"/>
+        <text x="305" y="158" font-size="24" text-anchor="middle" fill="#fff">💬</text>
+        <circle cx="55" cy="140" r="9" fill="#f0466e"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+
+  <!-- CONTACT INFO CARDS -->
+  <section class="section">
+    <h2>We'd Love to Hear From You</h2>
+    <div class="info-grid">
+      <div class="info-card">
+        <div class="i-icon">📧</div>
+        <h3>Email</h3>
+        <p><a href="mailto:contact.gtnotes@gmail.com">contact.gtnotes@gmail.com</a></p>
+        <p class="i-desc">For questions, suggestions, feedback and general inquiries.</p>
+        <a class="i-link" href="mailto:contact.gtnotes@gmail.com">Send us an Email →</a>
+      </div>
+      <div class="info-card">
+        <div class="i-icon">💡</div>
+        <h3>Suggestions & Feedback</h3>
+        <p class="i-desc">Have an idea that could make GT Notes Nepal better? Share your suggestions with us.</p>
+        <a class="i-link" href="mailto:contact.gtnotes@gmail.com?subject=Suggestion">Send Feedback →</a>
+      </div>
+      <div class="info-card">
+        <div class="i-icon">🐛</div>
+        <h3>Report an Issue</h3>
+        <p class="i-desc">Found an incorrect note, broken link or technical problem? Let us know so we can improve the website.</p>
+        <a class="i-link" href="mailto:contact.gtnotes@gmail.com?subject=Issue Report">Report an Issue →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM + EMAIL CARD -->
+  <section class="section form-section">
+    <div class="form-layout">
+      <div class="form-card">
+        <h2 class="form-heading">Send Us a Message</h2>
+
+        <form id="contactForm">
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email address" required>
+          </div>
+          <div class="field">
+            <label for="subject">Subject</label>
+            <select id="subject" required>
+              <option value="" disabled selected>What is your message about?</option>
+              <option>General Inquiry</option>
+              <option>Feedback</option>
+              <option>Suggestion</option>
+              <option>Report an Issue</option>
+              <option>Content Correction</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" rows="6" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Send Message →</button>
+        </form>
+
+        <div class="success-box" id="successBox">
+          <div class="success-icon">✅</div>
+          <h3>Message Sent!</h3>
+          <p>Thank you for contacting GT Notes Nepal. We'll review your message and get back to you through email.</p>
+        </div>
+      </div>
+
+      <div class="email-card">
+        <div class="e-icon">📧</div>
+        <h3>Contact Email</h3>
+        <a class="e-email" href="mailto:contact.gtnotes@gmail.com">contact.gtnotes@gmail.com</a>
+        <p>For all general inquiries, feedback, suggestions and website-related questions.</p>
+        <a class="e-btn" href="mailto:contact.gtnotes@gmail.com">Email Us →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q">How can I contact GT Notes Nepal? <span class="faq-caret">＋</span></button>
+        <div class="faq-a">You can contact us through <a href="mailto:contact.gtnotes@gmail.com">contact.gtnotes@gmail.com</a>.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Can I suggest a new resource? <span class="faq-caret">＋</span></button>
+        <div class="faq-a">Yes. We welcome suggestions for notes, questions and other useful educational resources.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">I found an error in a resource. What should I do? <span class="faq-caret">＋</span></button>
+        <div class="faq-a">Please contact us and include the resource name and details about the issue so it can be reviewed.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Are the resources free? <span class="faq-caret">＋</span></button>
+        <div class="faq-a">GT Notes Nepal focuses on providing free educational resources for students.</div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="wrap cta-inner">
+    <h2>Have Something to Share?</h2>
+    <p>Your feedback helps us make GT Notes Nepal better for students.</p>
+    <a class="btn btn-white" href="mailto:contact.gtnotes@gmail.com">Contact Us →</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap footer-grid">
+    <div>
+      <h4>GT Notes Nepal</h4>
+      <p>Free SEE & NEB Notes, Past Questions & Study Resources for Nepali Students.</p>
+      <p class="footer-email"><a href="mailto:contact.gtnotes@gmail.com">contact.gtnotes@gmail.com</a></p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Seesubjects.html">Secondary Level</a></li>
+        <li><a href="+2.html">+2 / NEB</a></li>
+        <li><a href="mq.html">Model Questions</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="PQ.html">Previous Year Questions</a></li>
+        <li><a href="free.html">Free Resources</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">© 2026 GT Notes Nepal. All Rights Reserved.</div>
+</footer>
+
+<script src="contact.js"></script>
+</body>
+</html>
